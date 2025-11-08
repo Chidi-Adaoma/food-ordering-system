@@ -1,0 +1,36 @@
+/food-mvp/
+|-- config/
+|   |-- db.php               <-- Database Connection (PDO)
+|   |-- constants.php        <-- API Keys (Paystack)
+|
+|-- public/
+|   |-- index.php            <-- Menu Listing (Home)
+|   |-- checkout.php         <-- Checkout Form
+|   |-- payment_init.php     <-- Paystack Initialization (API Call)
+|   |-- payment_verify.php   <-- Paystack Webhook/Verification Endpoint
+|   |-- order_status.php     <-- Customer Order Status Page
+|   |-- admin.php            <-- Admin Order View
+|   |-- assets/
+|       |-- main.js          <-- Cart Logic
+|       |-- style.css        <-- Basic Styling
+|
+|-- src/
+|   |-- functions.php        <-- Helper functions (e.g., sanitization)
+|
+|-- .htaccess               <-- (Optional: For cleaner URLs/Webhook handling)
+
+
+food-mvp/
+├── config/
+│   └── db.php          <-- DB and API keys
+├── includes/
+│   └── functions.php   <-- Utility functions
+├── assets/
+│   └── css/
+│       └── style.css   <-- Custom CSS
+├── index.php           <-- Menu listing & Cart view
+├── checkout.php        <-- Customer details form
+├── process_order.php   <-- Initial order creation & Paystack init
+├── verify_payment.php  <-- Paystack webhook/return page
+├── admin.php           <-- Basic admin order view
+└── .htaccess           <-- (Optional, for clean URLs)
